@@ -1,0 +1,8 @@
+mails/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
